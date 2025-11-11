@@ -1,5 +1,14 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+
+## prompt:
+Generate unit test cases for #file:UserProfileForm.tsx
+run test cases and wait for completion
+if any failures adjust test cases and rerun
+
+## next test:
+https://nextjs.org/docs/app/guides/testing/jest
+
 ## Getting Started
 
 First, run the development server:
